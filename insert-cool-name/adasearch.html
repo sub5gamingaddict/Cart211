@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="search-page">
+        <img src="assets/mooglewhite.png" alt="moogle" class="moogle">
+        
+        <div class="search-box">
+            <div class="search-row search-bar"></div>
+            <a href="leave.html" class="search-row suggestion"> render tutorial</a>
+            <a href="adafakediary.html" class="search-row suggestion"> LoL Worlds</a>
+            <a href="leave.html" class="search-row suggestion"> budget tablets</a>
+            <a href="leave.html" class="search-row suggestion"> csp</a>
+            
+            <script>
+                const box = document.querySelector('.search-box');
+                const bar = document.querySelector('.search-bar');
+
+                bar.addEventListener("click", () => box.classList.toggle("open"));
+
+                document.addEventListener("click", (e) =>{
+                    if (!box.contains(e.target)) box.classList.remove("open");
+                });
+            </script>
+        </div>
+    </div>
+</body>
+</html>
