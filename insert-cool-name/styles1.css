@@ -1,0 +1,256 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    text-align: center;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    flex-direction: column;
+}
+
+.title {
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.icons img {
+    width: 500px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.icons img:hover {
+    transform: scale(1.1);
+    position: relative;
+    z-index: 1;
+}
+
+a {
+    display: block;
+    line-height: 0;
+}
+
+.eye {
+    cursor: pointer;
+}
+
+.search-history {
+    position: absolute;
+    color: white;
+    top: 100px;
+    left: 20px;
+    margin: 0;
+}
+
+.history {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-self: flex-start;
+    margin-left: 20px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.thumb {
+    width: 330px;
+    height: 190px;
+    background-size: cover;
+    background-position: center;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.thumb img:hover {
+    transform: scale(1.1);
+    position: relative;
+    z-index: 1;
+}
+
+.item-title {
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.3rem;
+    color: white;
+    margin: 0;
+    text-align: left;
+}
+
+.back {
+    position: absolute;
+    top:  -30px;
+    left: -20px;
+}
+
+.back img {
+    width: 150px;
+    display: block;
+    transition: transform 0.3 ease;
+}
+
+.back img:hover {
+    transform: scale(1.1);
+}
+
+.leave {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.moogle {
+    width: 35vw;
+}
+
+.search-box {
+    width: 100%;
+    background: white;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.search-row {
+    display: block;
+    line-height: 1.5;
+    text-decoration: none;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+    color: black;
+    margin: 10px 0;
+}
+
+.search-row:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.search-box .suggestion {
+    margin: 0;
+    padding: 10px 20px;
+    color:black;
+    text-align: left;
+    text-decoration: none;
+}
+
+.search-box:not(.open) .suggestion {
+    display: none;
+}
+
+.search-bar {
+    width: 100%;
+    margin: 0px auto;
+    min-height: 1.5rem;
+    padding: 12px 20px;
+    font-size: 24px;
+    cursor: pointer;
+    background: white;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    box-sizing: border-box;
+}
+
+
+.lilyfakediary {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: white;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+}
+
+.lilyrealdiary {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: white;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+}
+
+.adafakediary {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: white;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+}
+
+.adarealdiary {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: white;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+}
+
+
+.emmafakediary {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: white;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+}
+
+.emmarealdiary {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    color: white;
+    font-family: 'Fuzzy Bubbles', sans-serif;
+    font-size: 1.5rem;
+}
+
+.disclaimer {
+   display: block;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.question {
+    color: white;
+}
+
+.choice {
+    font-size: 30px;
+    padding: 15px 40px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.choice:hover {
+    transform: scale(1.1);
+    position: relative;
+    z-index: 1;
+}

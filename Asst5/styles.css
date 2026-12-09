@@ -1,68 +1,9 @@
 body {
-    font-family: 'roboto', 'Inter', sans-serif;
+    font-family: "Josefin Sans", sans-serif;
     font-weight: 900;
-    /* Use the default size as the reference size */
     font-size: 1em;
-    /* Remove the inner spacing around the page */
     padding: 0;
-    /* Remove the browser's default outer page margins */
     margin: 0;
-}
-
-/* IMAGE HOVER EFFECTS */
-
-/* Position each figure so the text can appear over its image */
-.pict figure {
-    /* Create a positioning reference for child elements */
-    position: relative;
-    /* Allow figures to sit alongside each other */
-    display: inline-block;
-    /* Show a hand cursor when hovering over the figure */
-    cursor: pointer;
-}
-
-/*Make images fill available width */
-.pict img{
-    width: 100%;
-    /* Animate zoom and transparency changes over 0.3 seconds */
-    transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-/* hide the text until the image is hovered over */
-.hover-text {
-    /* hide the text by default */
-    display: none;
-    /* allows the text to sit on top of the image */
-    position: absolute;
-    bottom: 30px;
-    left: 10px;
-    /* use a black background with 70% opacity */
-    background-color: rgba(0, 0, 0, 0.7);
-    color: white;
-    padding: 8px;
-    border-radius: 4px;
-    /* keep the text on one line */
-    white-space: nowrap;
-}
-
-/* Reveals the text when the figure is hovered over */
-.pict figure:hover .hover-text {
-    /* change the text from hidden to visible */
-    display: block;
-}
-/* Enlarge and slightly fade images on hover */
-.pict figure:hover img{
-    /* increase the image size by 5% */
-    transform: scale(1.05);
-    opacity: 0.9;
-}
-
-/* Apply a blur and zoom effect to images with class "im". */
-.im:hover {
-    filter: blur(2px);
-    opacity: 0.9;
-    transform: scale(1.05);
-    transition: all 0.3 ease-in-out;
 }
 
 /* DESKTOP MENU */
@@ -73,14 +14,12 @@ body {
     align-items: center;
 }
 
-.menu1 a{
+.menu1 a {
     display: block;
 }
 
-/* Hide the Hamburger menu by default on desktop */
 .hamburger-menu {
     display: none;
-    /* the mobile media query will display it */
     align-items: center;
     justify-content: center;
 }
@@ -96,17 +35,13 @@ body {
     cursor: pointer;
 }
 
-/* Hide the close button by default */
 .close-menu {
     display: none;
 }
 
-
-/* MAIN CONTENT AND HEADINGS */
-
+/* MAIN CONTENT */
 #wrapper {
     width: 90%;
-    /* center the container horizontally */
     margin: 0 auto;
 }
 
@@ -116,38 +51,8 @@ h1 {
     margin-bottom: 1em;
 }
 
-header h2 {
-    margin-top: 0px;
-    margin-bottom: 30px;
-    text-align: right;
-    font-size: 20px;
-    color: darkgray;
-}
-
-.stories_title {
-    text-align: right;
-    font-size: 3em;
-}
-
-.intro {
-    font-size: 2em;
-    margin-bottom: 1em;
-    text-align: justify;
-}
-
-header h3 {
-    margin-top: 0px;
-    margin-bottom: 10px;
-    text-align: left;
-    font-size: 20px;
-    color: darkgray;
-}
-
 /* NAVIGATION BAR */
-
 nav {
-    /* first column: 60% of the grid width.
-    second column: the remaining available space available */
     display: grid;
     grid-template-columns: 60% 1fr;
     align-items: center;
@@ -163,495 +68,163 @@ nav a {
     text-decoration: none;
     color: black;
     font-weight: bold;
+    transition: transform 0.3s ease, color 0.3s ease;
 }
 
 nav a:hover {
     color: darkgray;
+    transform: scale(1.1);
 }
 
 .menuI {
     text-align: right;
 }
 
-.menuI_active {
-    text-align: right;
-    color: gray;
-}
-
-/* SECTION AND ARTICLES */
-
-section {
-    margin-bottom: 30px;
-    text-align: justify;
-}
-
- /* select the last paragraph inside an article */
- article p:last-child {
-    /* adding extra space below the final paragraph */
+/* the last paragraph of the story gets extra space below */
+article p:last-child {
     margin-bottom: 80px;
- }
+}
 
- article h3 {
-    margin-bottom: 10px;
-    color: darkgray;
- }
-
- /* FOOTER */
- footer {
+/* FOOTER */
+footer {
     margin-top: 20px;
     min-height: 30px;
     font-size: 10px;
     font-weight: lighter;
     text-align: right;
     font-style: italic;
- }
-
- footer a {
-    text-decoration: none;
-    color: black;
- }
-
- /* STORY PAGE LAYOUT */
-
- /* left column f the story page */
- .left-stories {
-    /* span five grid columns, from line 1 to 6 */
-    grid-column: 1 / 6;
-    margin: 0;
-    padding: 0;
- }
-
- /* right column containing the story text */
- .stories {
-    grid-column: 7 / 13;
-    margin: 0;
-    padding: 0;
-/* increase the text size by 20% */
-    font-size: 1.2em;
-    line-height: 1.5em;
- }
-
- .stories p {
-    margin-top: 0;
- }
-
- /* DESKTOP IMAGE GRID */
-
- .pict {
-    display: grid;
-    /* create 12 equally sized columns */
-    grid-template-columns: repeat(12, 1fr);
-    gap: 0;
-    margin: 0;
-    padding: 0%;
- }
-
- .im {
-    width: 100%;
-    height: auto;
-    /* request a square image area */
-    aspect-ratio: 1 / 1;
-    /* fill the image area without stretching the image: the image may be cropped to fit */
-    object-fit: cover;
-    /*include the padding and borders in the element dimenions */
-    box-sizing: border-box;
-    /* remove the extra baseline space between inline images */
-    display: block;
- }
-
- /* FIRST AND SECOND ROWS */
-
- /* Image 1: upper-left position */
- .im1 {
-    /* span 3 columns */
-    grid-column: 1 / 4;
-    /* span 2 rows */
-    grid-row: 1 / 3;
- }
-
- /* Image 2: beside image 1 */
- .im2 {
-    /* span the next 3 columns */
-    grid-column: 4 / 7;
-    /* span the same 2 rows */
-    grid-row: 1 / 3;
- }
-
-  /* Image 3: large rectangle on the right*/
- .im3 {
-    /* span 6 columns */
-    grid-column: 7 / 13;
-    /* span 4 rows */
-    grid-row: 1 / 5;
- }
-
- /* Image 4: below image 1 */
-.im4 {
-    /* use the same 3 columns as image 1 */
-    grid-column: 1 / 4;
-    /* spans rows 3 and 4 */
-    grid-row: 3 / 5;
 }
 
- /* Image 5: below image 2 */
-.im5 {
-    /* use the same 3 columns as image 2 */
-    grid-column: 4 / 7;
-    /* spans rows 3 and 4 */
-    grid-row: 3 / 5;
-}
-
-/* THIRD AND FOURTH ROWS */
-/* Image 6: large rectangle on the left */
-.im6 {
-    /* span 6 columns */
-    grid-column: 1 / 7;
-    /* spans 4 rows */
-    grid-row: 5 / 9;
-}
-
-/* Image 7: below image 2 */
-.im7 {
-    /* span same 3 columns */
-    grid-column: 7 / 10;
-    /* spans 2 rows */
-    grid-row: 5 / 7;
-}
-
-/* Image 8: beside image 7 */
-.im8 {
-    /* span the last 3 columns */
-    grid-column: 10 / 13;
-    /* Align with image 7 */
-    grid-row: 5 / 7;
-}
-
-/* Image 9: below image 7 */
-.im9 {
-    /* use the same columns as image 7 */
-    grid-column: 7 / 10;
-    /* spans rows 7 and 8 */
-    grid-row: 7 / 9;
-}
-
-.im10 {
-    /* use the same columns as image 8 */
-    grid-column: 10 / 13;
-    /* spans rows 7 and 8 */
-    grid-row: 7 / 9;
-}
-
-/* FINAL ROW: IMAGES 11 TO 14 */
-
-/*Apply shared positioning to images 11 and 13 */
-
-.im11,
-.im13 {
-    /* Initially assign the first 3 columns */
-    grid-column: 1 / 4;
-    /* span the final 2 rows */
-    grid-row: 9 / 11;
-}
-
-.im12,
-.im14 {
-    /* Initially assign the columns 4 through 6 */
-    grid-column: 4 / 7;
-    /* span the final 2 rows */
-    grid-row: 9 / 11;
-}
-
-/* Override the starting position for image 13 */
-.im13 {
-    /* place image 13 in columns 7 through 9 */
-    grid-column: 7 / 10;
-}
-
-/* Override the starting position for image 13 */
-.im14 {
-    /* place image 13 in columns 7 through 9 */
-    grid-column: 10 / 13;
-}
-
-/* END OF THE IMAGE GRID */
-
-/* SOCIAL MEDIA CONTAINER */
-.social-icons {
-    display: flex;
-    /* arrange these icons in a row */
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    width: 100%;
-}
-
-.social {
-    width: 30px;
-    height: 30px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    font-size: 15px;
-    text-decoration: none;
-    border-radius: 50%;
-    
-    /* Adds a smooth animation when the icons transform or shadow changes */
-    transition: 0.3s ease;
-    box-shadow: 0.3s ease;
-    /* transform animates movement, rotation, or scaling over 0.3 seconds */
-}
-
-/* INDIVIDUAL BRAND COLORS */
-.facebook {
-    background: #1877f2;
-}
-
-.instagram {
-    /* sets the gradient direction to 45 degrees */
-    background: linear-gradient(
-        45deg,
-        #feda75,
-        #fa7e1e,
-        #d62976,
-        #962fbf,
-        #4f5bd5);
-}
-
-.twitter {
-    background: black;
-}
-
-.tiktok {
-    background: #111111;
-}
-
-.youtube {
-    background: #ff0000;
-}
-
-.linkedin {
-    background: #0a66c2;
-}
-
-.github {
-    background: #24292f;
-}
-
-/* HOVER EFFECTS */
-.social:hover {
-    /* moves the icon upward by 6px and enlarges it by 8% */
-    transform: translateY(-6px) scale(1.08);
-    /* adds shadow display, has vakues, horizontal offset, vertical offset,
-    blur radius and shadow colot */
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
-}
-
-/* keyboard accessibility - applies these styles when the icon is focused
-using keyboard navigation, such as the Tab key */
-.social:focus-visible {
-    outline: 3px solid #38bdf8;
-    /* Adds 5px of space between the outline and the icon */
-    outline-offset: 5px;
-}
-
-/* CREDITS */
-.credits {
-    margin-top: 10px;
-    font-size: 1em;
-    width: 100%
-}
-
-/*RESPOSIVE DESIGN */
+/* RESPONSIVE: menu and page chrome */
 @media (max-width: 1024px) {
-
     .hamburger-menu {
-        display: Flex;
+        display: flex;
         align-items: center;
     }
 
     .menu1 {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: white;
-    /* Stack menu links vertically */
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-}
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: white;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
 
-.menu1 a {
-    padding: 20px;
-}
+    .menu1 a {
+        padding: 20px;
+    }
 
-.close-menu {
-    display: block;
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    font-size: 2em;
-    color: gray;
-}
+    .close-menu {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 2em;
+        color: gray;
+    }
 
-.hamburger-menu {
-    grid-column: auto;
-}
-.menu-deployed {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100vh;
-    /* Keep the menu in place while scrolling */
-    position: fixed;
-    top: 0;
-    left: 0;
-    background-color: white;
-    z-index: 1000;
-    padding-top: 50px;
-}
+    .menu-deployed {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: white;
+        z-index: 1000;
+        padding-top: 50px;
+    }
 
-.menu1 .active {
-    color: #111111;
-}
+    .menu1 .active {
+        color: #111111;
+    }
 
-/* remove any grid-column placement from the hamburger */
-.hamburger-menu {
-    /* let the browser position it automatically in a grid */
-    grid-column: auto;
-}
+    button {
+        border-width: 0px;
+        background-color: white;
+    }
 
-button {
-    border-width: 0px;
-    background-color: white;
-}
+    nav {
+        margin: 0;
+        margin-bottom: 50px;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 20px;
+        line-height: 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        border-bottom: 4px solid black;
+        background: black;
+        z-index: 1000;
+        color: white;
+    }
 
-nav {
-    margin: 0;
-    margin-bottom: 50px;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 10px 20px;
-    line-height: 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    border-bottom: 4px solid black;
-    background: black;
-    z-index: 1000;
-    color: white;
-}
+    h1 {
+        margin-top: 50px;
+    }
 
-h1 {
-    margin-top: 50px;
-}
-nav a {
-    color: white;
-}
+    nav a {
+        color: white;
+    }
 
-/* MOBILE CONTENT WRAPPER */
-#wrapper {
-    margin-top: 500px;
-    position: relative;
-    width: 90%;
-    margin: 0 auto;
-    /* prevent the wrapper from floating to one side */
-    float: none;
-}
+    #wrapper {
+        position: relative;
+        width: 90%;
+        margin: 0 auto;
+        float: none;
+    }
 
-footer {
-    margin-top: 40px;
-    font-size: 12px;
-}
-
-/* TWO COLUMN MOBILE IMAGE GRID */
-.pict {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    grid-auto-flow: row;
-    align-items: start;
-}
-/* reset desktop pos and constrain each grid item. the speial character ^ is called a caret. In CSS, when used inside an attribute selector, it means "start with". ^= - the attribute value must start with the specified text. */
-
-.pict figure
-.pict [class^="im"] {
-    grid-column: auto;
-    grid-row: auto;
-
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-/* Make images fit inside their columns */
-.picy img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    box-sizing: border-box;
-}
-
-/* Prevent hover effects from creating horizontal overflow */
-.pict figure:hover img,
-.pict .im:hover {
-    transform: none;
-}
-
-/* keep hover text inside the image */
-.pict .hover-text {
-    max-width: calc(100% - 20%);
-    box-sizing: border-box;
-    white-space: normal;
-}
-
-@media (max-width: 600px) {
-    .pict{
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 5px;
+    footer {
+        margin-top: 40px;
+        font-size: 12px;
     }
 }
 
-/* MOBILE STORY LAYOUT */
+/* STORY LAYOUT */
+.story {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
 
-.left-stories {
-    grid-column: 1 / 3;
+.story-photo {
+    flex: 0 0 35%;
     margin: 0;
-    padding: 0;
 }
 
-.stories {
-    grid-column: 1 / 3;
-    margin: 0;
-    padding: 0;
-    font-size: 1.2em;
-    line-height: 1.5em;
+.story-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
 }
 
-/* MOBILE BOOK GRID */
-.books {
-    grid-template-columns: auto auto;
-    gap: 16px;
+.story-text {
+    flex: 1;
+    padding: 24px;
+    border: 2px solid #000;
+    border-radius: 16px;
 }
+
+@media (max-width: 700px) {
+    .story {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .story-photo {
+        flex: none;
+        width: 100%;
+    }
 }
