@@ -46,13 +46,13 @@ a {
     cursor: pointer;
 }
 
-.search-history {
+/* .search-history {
     position: absolute;
     color: white;
     top: clamp(60px, 10vh, 100px);
     left: 20px;
     margin: 0;
-}
+} */
 
 .history {
     display: flex;
@@ -97,11 +97,31 @@ a {
     margin: 0;
     text-align: left;
 }
-
+/* 
 .back {
     position: absolute;
     top: -30px;
     left: -20px;
+} */
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    align-self: flex-start;      /* stick to the left, like .history */
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 20px;
+    margin-bottom: 20px;
+}
+
+.search-history {
+    color: white;
+    margin: 0;
+}
+
+.back {
+    flex-shrink: 0;              /* arrow never gets squished by the heading */
 }
 
 .back img {
