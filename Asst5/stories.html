@@ -120,6 +120,14 @@
             <small>copyright Wassim Naim, cart 211, Fall 2026, assessment 5, credits: humansofnyarchive.com</small>
         </footer>
     </div>
+    <script>
+    const menu = document.querySelector(".menu1");
+    const openBtn = document.querySelector(".hamburger-menu button");
+    const closeBtn = document.querySelector(".close-menu");
+
+    openBtn.addEventListener("click", () => menu.classList.add("menu-deployed"));
+    closeBtn.addEventListener("click", () => menu.classList.remove("menu-deployed"));
+</script>
     
 </body>
 </html>

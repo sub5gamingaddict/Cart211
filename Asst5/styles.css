@@ -228,3 +228,89 @@ footer {
         width: 100%;
     }
 }
+
+/* GALLERY GRID */
+.pict {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 14vw;
+    gap: 16px;
+}
+
+.pict figure {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.pict figure a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.im {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* the fifth picture is the big one: top right, two rows tall */
+.im5 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* the last picture is wider so the final row has no gap */
+.im14 {
+    grid-column: span 2;
+}
+
+/* zoom on hover */
+.pict figure:hover .im {
+    transform: scale(1.1);
+}
+
+/* caption appears on hover */
+.hover-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    font-size: 0.9em;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.pict figure:hover .hover-text {
+    opacity: 1;
+}
+
+/* tablet */
+@media (max-width: 1024px) {
+    .pict {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 40vw;
+    }
+}
+
+/* phone */
+@media (max-width: 500px) {
+    .pict {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 80vw;
+    }
+
+    .im5,
+    .im14 {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
