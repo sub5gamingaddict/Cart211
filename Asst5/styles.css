@@ -314,3 +314,56 @@ footer {
         grid-row: span 1;
     }
 }
+
+/* SOCIAL ICONS */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.social {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* brand colors */
+.facebook  { background: #1877f2; }
+.instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+.twitter   { background: black; }
+.tiktok    { background: #111111; }
+.youtube   { background: #ff0000; }
+.linkedin  { background: #0a66c2; }
+.github    { background: #24292f; }
+
+/* hover: lift and enlarge */
+.social:hover {
+    transform: translateY(-6px) scale(1.08);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* keyboard accessibility */
+.social:focus-visible {
+    outline: 3px solid #38bdf8;
+    outline-offset: 5px;
+}
+
+/* credits under the icons */
+.credits {
+    margin-top: 10px;
+    width: 100%;
+}
